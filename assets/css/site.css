@@ -883,6 +883,12 @@ h1.brand span,
   align-items: center;
 }
 
+.split--solo {
+  grid-template-columns: minmax(0, 40rem);
+  width: min(100%, var(--max-width));
+  margin-inline: auto;
+}
+
 .split--reverse {
   direction: rtl;
 }

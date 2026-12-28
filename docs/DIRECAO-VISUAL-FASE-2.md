@@ -129,7 +129,7 @@ Segundo título longo, endereço, lista de serviços, stats, badges, cards, nome
 3. **Resultados** - grid assimétrico (2/3 + 1/3), fotos edge-to-edge 
 4. **Experiência** - `1274`/`1275` + texto de avaliação 
 5. **Sobre** - retrato + Kérastase (1 imagem) 
-6. **Salão** - fachada + CTA Maps 
+6. **Salão** - fotos do Glow Beauty + CTA Maps. Até haver essas fotos, a Localização usa só o retrato temporário e não mostra interior do Les Amis. 
 7. **Footer** - mínimo + WhatsApp 
 
 Prova `1269`/`1270`: entra no grid de **Resultados** (sem legenda de nome).

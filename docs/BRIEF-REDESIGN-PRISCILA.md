@@ -3,7 +3,7 @@
 **Status:** Documento mestre (fonte da verdade) 
 **Domínio atual:** https://pribertolaccini.com.br/ 
 **Repo:** SITE_PRISCILA (GitHub Pages) 
-**Última atualização:** 2026-09-22 
+**Última atualização:** 2026-12-28 
 
 > Este arquivo é a referência única do projeto. 
 > Decisões de produto, marca, conteúdo, assets e técnico vivem aqui. 
@@ -22,6 +22,20 @@
 **FAQ schema (o que é):** dados JSON-LD no `<head>` para o Google entender perguntas e respostas. **Não aparece na tela.** Diferente de uma seção FAQ visível (que foi revertida de propósito).
 
 **Brief “atualizado”:** só este arquivo de documentação (status, restore, o que foi reaplicado). Não muda o site.
+
+### Local atual (2026-12-28)
+
+| Item | Valor |
+|------|--------|
+| Salão | Glow Beauty |
+| Endereço escrito no site | Rua Joaquim Pitaguary, 154, Ouro Fino/MG |
+| Maps | Pino da casa 154 (cadastro Google: Pitaguari, sem Y). O texto do site permanece Pitaguary. |
+| Página Localização | Hero temporário com `retrato.webp`. Sem fotos de interior do Les Amis. |
+
+**Fotos pendentes do Glow Beauty**
+- Quando houver fotos do espaço novo, recolocar fachada/interior/espera na página Localização.
+- Substituir também o retrato atual do hero de Localização (`retrato.webp`) por foto do Glow Beauty.
+- Até lá, manter só o retrato e o endereço/Maps.
 
 ---
 
@@ -49,7 +63,7 @@ Substituir o site tipo Linkfly/Linktree por um **site de marca de autor** que:
 |------|----------|
 | Profissional | Priscila Bertolaccini |
 | Tempo de mercado | ~2 anos (não usar como headline de prova) |
-| Salão | Les Amis Campinas - alto padrão, Nova Campinas |
+| Salão | Glow Beauty - Ouro Fino/MG |
 | Concorrência interna | 3 cabeleireiras renomadas (10+ anos) no mesmo salão |
 | Aquisição | Instagram dela + Google (busca local) |
 | Ticket | High ticket · avaliação presencial como porta de entrada |
@@ -91,9 +105,9 @@ Substituir o site tipo Linkfly/Linktree por um **site de marca de autor** que:
 |------|------------|
 | Site | https://pribertolaccini.com.br/ |
 | Instagram dela | https://www.instagram.com/prisbertolaccini/ |
-| Instagram salão | https://www.instagram.com/lesamiscampinas/ |
-| Google Maps - Les Amis | Place Les Amis Campinas (usar link limpo do Maps, não photosphere) |
-| Google - ficha dela | Priscila Bertolaccini - Cabeleireira em Campinas |
+| Instagram salão | Removido do site até haver perfil do Glow Beauty |
+| Google Maps | Pino da casa em Rua Joaquim Pitaguary, 154, Ouro Fino/MG |
+| Google - ficha dela | Priscila Bertolaccini - Cabeleireira em Ouro Fino |
 | WhatsApp | `+55 35 99817-1030` → `wa.me/+5535998171030` |
 | Bio IG (referência) | MEGA HAIR • MECHAS • HENNA • CORTE · Care Coach @kerastase_official · Campinas/SP · Agende aqui |
 
@@ -101,17 +115,17 @@ Substituir o site tipo Linkfly/Linktree por um **site de marca de autor** que:
 
 **Home / global**
 ```
-Olá Priscila, vim pelo site e quero agendar um horário no Les Amis.
+Olá Priscila, vim pelo site e quero agendar um horário no Glow Beauty.
 ```
 
 **Páginas Mega Hair / Mechas / Henna**
 ```
-Olá Priscila, vim pelo site e quero agendar uma avaliação de [SERVIÇO] no Les Amis.
+Olá Priscila, vim pelo site e quero agendar uma avaliação de [SERVIÇO] no Glow Beauty.
 ```
 
 **Cortes**
 ```
-Olá Priscila, vim pelo site e quero agendar um horário de corte no Les Amis.
+Olá Priscila, vim pelo site e quero agendar um horário de corte no Glow Beauty.
 ```
 
 ---
@@ -125,7 +139,7 @@ Olá Priscila, vim pelo site e quero agendar um horário de corte no Les Amis.
 | Trabalhos | `/trabalhos` | Portfólio |
 | Feedback | `/feedback` | Prova social (prints) |
 | Sobre | `/sobre` | Confiança + método + Kérastase |
-| Salão & Contato | `/salao-contato` | Les Amis + Maps + WhatsApp |
+| Salão & Contato | `/salao-contato` | Glow Beauty + Maps + WhatsApp |
 
 > **2026-09-22:** landings `/mega-hair`, `/mechas`, `/henna-camuflagem-de-branco`, `/cortes` foram **removidas**. Conteúdo e vídeos ficam em `/servicos/`. URLs antigas passam a 404.
 
@@ -178,12 +192,11 @@ Sem segundo título longo, cards, stats ou endereço na primeira viewport.
 | `IMG_1272.MOV` | Processo genérico: lavagem → corte → finalização (mudo) - **não** é Alexandra Richter |
 | `IMG_1240` | Detalhe técnico (mãos + ferramenta) |
 
-#### Experiência / Les Amis
+#### Experiência / Glow Beauty
 | Arquivo | Uso |
 |---------|-----|
-| `IMG_6664` | Fachada Les Amis |
-| `IMG_1274` | Interior wide |
-| `IMG_1275` | Espera / avaliação |
+| `retrato.webp` | Hero temporário de Localização. Substituir quando houver foto do Glow Beauty. |
+| Fachada / interior / espera | Pendente. Não usar fotos do Les Amis. Recolocar quando o espaço novo for fotografado. |
 
 #### Prova social - cliente destaque (fotos sem nome)
 | Arquivo | Uso |
@@ -327,9 +340,9 @@ Definidos em `DIRECAO-VISUAL-FASE-2.md` (`#F7F3EE`, `#1C1A18`, `#8A7355`, …).
 - Canonical por página · `sitemap.xml` · `robots.txt` 
 - Schema: `HairSalon` / `Person` + `OfferCatalog` (4 serviços) 
 - FAQ schema nas páginas de serviço (objeções reais) 
-- NAP consistente com Maps do Les Amis 
+- NAP consistente: Glow Beauty, Rua Joaquim Pitaguary, 154, Ouro Fino/MG 
 - Core Web Vitals: LCP otimizado (hero leve) 
-- Keywords locais: Campinas / Nova Campinas por serviço 
+- Keywords locais: Ouro Fino / MG por serviço 
 
 ---
 
@@ -396,7 +409,8 @@ Reaproveitar IDs atuais do `index.html` (GTAG `G-Q21BVTZ1GJ`, Pixel `12489654473
 - [ ] CTA único **Agendar horário** (WhatsApp) em todas as páginas críticas
 - [ ] “Avaliação” só onde o serviço exige (copy Mega/Mechas/Henna), não no botão global
 - [ ] Sem preço numérico; processo de avaliação explícito 
-- [ ] Les Amis + Maps + Instagrams corretos 
+- [ ] Glow Beauty + Maps + Instagrams corretos
+- [ ] Fotos do Glow Beauty na Localização (hoje: só retrato temporário) 
 - [ ] Vídeos mudos e leves 
 - [ ] Prova social só visual (`1269`/`1270`) - **sem nome** no site
 - [ ] Pixel/GA disparando em `cta_whatsapp` 
