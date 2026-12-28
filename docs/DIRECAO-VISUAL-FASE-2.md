@@ -114,8 +114,7 @@
 - H1 visual = nome. Keywords nas seções seguintes e titles de página.
 
 ### WhatsApp
-- Home / global: `Olá Priscila, vim pelo site e quero agendar um horário no Les Amis.`
-- Mega / Mechas / Henna: pode manter “avaliação de [serviço]” na mensagem daquela página.
+- Todos os botões: `Oi Pri, vim pelo site e quero agendar um horário!`
 
 ### O que NÃO vai no hero
 Segundo título longo, endereço, lista de serviços, stats, badges, cards, nome de cliente.

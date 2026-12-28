@@ -113,19 +113,10 @@ Substituir o site tipo Linkfly/Linktree por um **site de marca de autor** que:
 
 ### Mensagem WhatsApp (padrão)
 
-**Home / global**
-```
-Olá Priscila, vim pelo site e quero agendar um horário no Glow Beauty.
-```
+Todos os botões de WhatsApp usam a mesma mensagem:
 
-**Páginas Mega Hair / Mechas / Henna**
 ```
-Olá Priscila, vim pelo site e quero agendar uma avaliação de [SERVIÇO] no Glow Beauty.
-```
-
-**Cortes**
-```
-Olá Priscila, vim pelo site e quero agendar um horário de corte no Glow Beauty.
+Oi Pri, vim pelo site e quero agendar um horário!
 ```
 
 ---
